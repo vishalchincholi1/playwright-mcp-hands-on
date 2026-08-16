@@ -1,4 +1,4 @@
-# 🐴 The Donkey-Proof Guide to Playwright MCP
+
 
 *Hee-haw! Welcome! If you are reading this, you want to know what this project is without using big, scary technical words.*
 
